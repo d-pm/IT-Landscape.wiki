@@ -4,12 +4,12 @@ Welkom op de wiki van dit project. Hier vind je de documentatie van alle opdrach
 
 ## Inhoudstafel
 
-| Opdracht | Onderwerp | Link |
-|----------|-----------|------|
-| Opdracht 1 | Docker — installatie, commando's, Dockerfile, Docker Compose | [Docker](Docker) |
-| Opdracht 2 | CMS — WordPress opzetten via Docker + CV-pagina | [CMS](CMS) |
-| Opdracht 3 | MongoDB — NoSQL database via Docker Compose | [MongoDB](MongoDB) |
-| Opdracht 4 | CI/CD — Automatische pipeline met GitHub Actions | [CI/CD](CICD) |
+| Opdracht | Onderwerp |
+|----------|-----------|
+| Opdracht 1 | Docker — installatie, commando's, Dockerfile, Docker Compose |
+| Opdracht 2 | CMS — WordPress opzetten via Docker + CV-pagina |
+| Opdracht 3 | MongoDB — NoSQL database via Docker Compose | 
+| Opdracht 4 | CI/CD — Automatische pipeline met GitHub Actions | 
 
 ---
 
