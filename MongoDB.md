@@ -78,7 +78,7 @@ docker compose up -d
 ```bash
 docker exec -it mijn-mongodb mongosh -u admin -p geheim
 ```
-><img width="600" alt="image" src="https://github.com/user-attachments/assets/6985c11b-0111-4e3a-bad2-3835e1b0eb7c" />
+><img width="800" alt="image" src="https://github.com/user-attachments/assets/6985c11b-0111-4e3a-bad2-3835e1b0eb7c" />
 
 
 ### Docker-commando's voor het beheren van de MongoDB container
@@ -93,7 +93,7 @@ docker exec -it mijn-mongodb mongosh -u admin -p geheim
 
 ### Mongo Express — Beheerstool
 
-> <img width="600" alt="image" src="https://github.com/user-attachments/assets/4a097ca6-55be-4643-bfb4-9e012348ffcf" />
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/4a097ca6-55be-4643-bfb4-9e012348ffcf" />
 
 **Mongo Express** is een webgebaseerde beheerstool voor MongoDB. Na het opstarten is het bereikbaar via `http://localhost:8081`.
 
