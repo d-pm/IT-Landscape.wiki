@@ -30,7 +30,8 @@
 
 ### Opdracht 4 — CI/CD
 - [Wat is CI/CD](CICD#wat-is-cicd)
-- [Pipeline opzetten](CICD#pipeline-opzetten)
+- [Pipeline opzetten](CICD#deel-1-cicd-pipeline-opzetten-met-github-actions)
+- [Documentatie](CICD#deel-2-documentatie)
 
 ---
 
