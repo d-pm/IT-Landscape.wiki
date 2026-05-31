@@ -49,7 +49,6 @@ EXPOSE 3000
 
 Zorg ervoor dat deze bestanden in je GitHub repository staan.
 
-><img width="800" alt="image" src="https://github.com/user-attachments/assets/9084d4b9-fac2-48b9-a5ce-2e69c4a74113" />
 
 ### Stap 2: GitHub Action workflow aanmaken
 
@@ -96,6 +95,8 @@ jobs:
           push: true
           tags: ghcr.io/${{ github.repository }}:latest
 ```
+
+><img width="800" alt="image" src="https://github.com/user-attachments/assets/9084d4b9-fac2-48b9-a5ce-2e69c4a74113" />
 
 ### Stap 3: Workflow controleren
 
